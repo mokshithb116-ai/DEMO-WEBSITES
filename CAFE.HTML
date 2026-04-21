@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Urban Brew Cafe</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: rgb(245,245,245);
+    }
+
+    /* NAVBAR */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 50px;
+      background: rgb(30,20,10);
+      color: white;
+    }
+
+    .nav-links button {
+      margin-left: 15px;
+      padding: 10px 20px;
+      border-radius: 30px;
+      border: none;
+      background: rgb(200,150,100);
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* HERO */
+    .hero {
+      height: 420px;
+      margin: 20px;
+      border-radius: 30px;
+      background: url("https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb") center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+    }
+
+    .hero p {
+      font-size: 20px;
+    }
+
+    /* FEATURES */
+    .features {
+      display: flex;
+      justify-content: space-around;
+      padding: 40px;
+      flex-wrap: wrap;
+    }
+
+    .feature-box {
+      background: white;
+      padding: 20px;
+      border-radius: 25px;
+      width: 200px;
+      margin: 10px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgb(0,0,0);
+    }
+
+    /* GALLERY */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 25px;
+    }
+
+    /* FOOD */
+    .food {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .food-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .food-card {
+      background: white;
+      padding: 20px;
+      border-radius: 25px;
+      box-shadow: 0 4px 10px rgb(0,0,0);
+    }
+
+    .food-card img {
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    /* ABOUT */
+    .about {
+      padding: 40px;
+      text-align: center;
+    }
+
+    /* MENU IMAGE */
+    .menu {
+      display: none;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .menu img {
+      width: 80%;
+      border-radius: 25px;
+    }
+
+    /* CONTACT */
+    .contact {
+      display: none;
+      padding: 40px;
+    }
+
+    .contact-box {
+      background: white;
+      padding: 30px;
+      border-radius: 25px;
+      max-width: 500px;
+      margin: auto;
+      text-align: center;
+      box-shadow: 0 4px 10px rgb(0,0,0);
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div>☕ Urban Brew</div>
+    <div class="nav-links">
+      <button onclick="showMenu()">Menu</button>
+      <button onclick="showContact()">Contact</button>
+    </div>
+  </div>
+
+  <!-- HOME -->
+  <div id="home">
+
+    <div class="hero">
+      <h1>Urban Brew Cafe</h1>
+      <p>Relax • Enjoy • Repeat</p>
+    </div>
+
+    <div class="features">
+      <div class="feature-box">Fresh Coffee ☕</div>
+      <div class="feature-box">Free WiFi 📶</div>
+      <div class="feature-box">Cozy Ambience 🪑</div>
+    </div>
+
+    <h2 style="text-align:center;">Our Ambience</h2>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8">
+      <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0">
+      <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814">
+    </div>
+
+    <div class="food">
+      <h2>Our Delicious Food</h2>
+
+      <div class="food-grid">
+        <div class="food-card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+          <p>Latte</p>
+        </div>
+
+        <div class="food-card">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+          <p>Cappuccino</p>
+        </div>
+
+        <div class="food-card">
+          <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096">
+          <p>Cold Coffee</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="about">
+      <h2>About Us</h2>
+      <p>Urban Brew is a cozy cafe where you can enjoy fresh coffee, delicious food, and relaxing ambience with your friends and family.</p>
+    </div>
+
+  </div>
+
+  <!-- MENU -->
+  <div id="menu" class="menu">
+    <h2>Our Menu</h2>
+    <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4">
+  </div>
+
+  <!-- CONTACT -->
+  <div id="contact" class="contact">
+    <div class="contact-box">
+      <h2>Contact Us</h2>
+      <p>📍 Location: Main Road, Your City</p>
+      <p>☎️ Call us: 9876543210</p>
+      <p>🎉 Kitty Parties Available</p>
+      <p>We host small events, birthday parties, and cozy gatherings.</p>
+    </div>
+  </div>
+
+  <script>
+    function showMenu() {
+      document.getElementById("home").style.display = "none";
+      document.getElementById("menu").style.display = "block";
+      document.getElementById("contact").style.display = "none";
+    }
+
+    function showContact() {
+      document.getElementById("home").style.display = "none";
+      document.getElementById("menu").style.display = "none";
+      document.getElementById("contact").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
